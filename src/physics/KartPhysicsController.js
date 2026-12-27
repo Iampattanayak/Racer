@@ -523,7 +523,7 @@ export async function createKartPhysicsController(splineData, manifest, roadGeo)
       } else if (code === 'KeyD' || code === 'ArrowRight') {
         kbKeys.right = true;
         if (state.autopilot) setAutopilot(false);
-      } else if (code === 'KeyP') {
+      } else if (code === 'KeyP' && !e.repeat) {
         setAutopilot(!state.autopilot);
       } else if (code === 'KeyR') {
         resetToStart();
